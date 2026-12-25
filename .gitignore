@@ -1,0 +1,14 @@
+# Secrets
+.env
+**/.env
+
+# Private book PDF
+private/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dependencies
