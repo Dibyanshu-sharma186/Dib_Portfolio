@@ -50,7 +50,7 @@ const buyBookBtn = document.getElementById("buyBookBtn");
 const downloadBookBtn = document.getElementById("downloadBookBtn");
 const paymentMessage = document.getElementById("paymentMessage");
 
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "https://dib-portfolio.onrender.com";
 let downloadToken = null;
 
 if (buyBookBtn) {
