@@ -31,7 +31,7 @@ client = razorpay.Client(auth=(KEY_ID, KEY_SECRET))
 
 PDF_PATH = BASE_DIR / "private" / "The_Rap_Within_Me.pdf"
 
-BOOK_PRICE = 24900  # ₹249 in paise
+BOOK_PRICE = 1000  # ₹10 in paise
 TOKEN_VALIDITY = 15 * 60  # 15 minutes
 
 # Temporary in-memory download tokens
